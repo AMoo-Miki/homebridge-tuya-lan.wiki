@@ -1,4 +1,4 @@
-You will need your iPhone and console access to the server you are using or plan to use for Homebridge. All the following steps are to be performed on the console of your server, unless stated. While it might appear to be just too much, it hardly takes 5 minutes to get done.
+You will need your iPhone and console access to the server you are using or plan to use for Homebridge. All the following steps are to be performed on the console of your server, unless stated. While it might appear to be just too much, it hardly takes 5 minutes to get done if you have a functioning Homebridge setup.
 
 > **Make sure you perform the cleanup steps after you are done.**
 
