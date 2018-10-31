@@ -1,4 +1,3 @@
-# Setup Instructions
 You will need your iPhone and console access to the server you are using or plan to use for Homebridge. All the following steps are to be performed on the console of your server, unless stated.
 
 While the number of steps might scare you, they hardly take 5 minutes if you already have Homebridge working.
