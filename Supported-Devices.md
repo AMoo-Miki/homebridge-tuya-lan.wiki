@@ -1,4 +1,4 @@
-I would love to add support for all the devices you have. If your device type isn't supported yet, follow the instructions here.
+I would love to add support for all the devices you have. If your device type isn't supported yet, follow the [instructions here](#adding-supported-for-new-devices).
 
 The `type` of devices available are:
 
