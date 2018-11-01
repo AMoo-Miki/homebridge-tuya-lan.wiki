@@ -58,6 +58,9 @@ While the number of steps might scare you, they hardly take 5 minutes if you alr
     1) After storing the `id` and `key` combinations elsewhere, follow the clean up instructions below to get rid of all the things we won't need anymore, and to be able to use your phone again.
 1) Update the `config.json` file of your Homebridge setup, by modifying the sample configurations and using the `id` and `key` combinations.
 
+> To find out which `id` belongs to which device, open the Tuya Smart app and check the `Device Information` by tapping the configuration icon of your devices; it is almost always a tiny icon on the top-right.
+
+
 ## Cleanup Instruction
 After taking note of your `id` and `key` combinations, you have no need for `anyproxy` or `@tuyapi/cli`. Follow this steps to revert the changes you made above. **Do not miss these!**
 
