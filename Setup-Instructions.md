@@ -8,7 +8,7 @@ While the number of steps might scare you, they hardly take 5 minutes if you alr
 1) Add all your devices to the Tuya Smart app to avoid having to repeat the following painful steps.
 1) Follow these steps to get the `id` and `key` combinations for the devices:
     1) Execute `npm i -g anyproxy @tuyapi/cli`.
-       * `@tuyapi/cli` is command-line tool built by [Max Isom](https://maxisom.me) to facilitate the extraction of the `id` and `key` combinations.
+       * `@tuyapi/cli` is a command-line tool built by [Max Isom](https://maxisom.me) to facilitate the extraction of the `id` and `key` combinations.
        * `anyproxy` is a NodeJS based proxy server by the folks at [Alibaba](https://github.com/alibaba/anyproxy).
        * We will remove the proxy server from your machine when we are done.
        
