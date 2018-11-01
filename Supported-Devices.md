@@ -27,6 +27,7 @@ These device can have any number of controllable outlets. To let the plugin know
     /* This device has 3 outlets and 2 USB ports, all individually controllable */
     "outletCount": 5
 }
+```
 
 ## Adding Supported for New Devices
 My hope is to be able to grow the list of device types that this plugin can support. It would be hard to get my hands on every possible type of device but you can help by sending me the "signature" your device uses and I could add support for it. If you are comfortable coding, you could even raise a pull request.
