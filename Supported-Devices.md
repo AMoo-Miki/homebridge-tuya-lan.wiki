@@ -11,6 +11,7 @@ The `type` of devices available are:
 |Smart Power Strip|`MultiOutlet`<sup>[1](#smart-power-strips)</sup>|Smart power strips that allow each outlet to be turned on and off individually <small>([instructions](#smart-power-strips))</small>|
 |Slightly Smart Power Strip|`Outlet`|Smart power strips that don't allow individual control of the outlets|
 |Air Conditioner|`AirConditioner`<sup>[2](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
+|Heat Convector|`Convector`<sup>[3](#heat-convectors)</sup>|Heating panels <small>([instructions](#air-conditioners))</small>|
 
 
 ## Additional Parameters
@@ -67,6 +68,40 @@ These devices have cooling and/or heating capabilities; they could also have _dr
 
     /* Temperature change steps, in Celsius (°C) */
     "minTemperatureSteps": 1,
+}
+```
+
+### Heat Convectors
+The heating panels have a _low_ or _high_ setting but since HomeKit's definition doesn't accommodate that, I have mapped it to `Fan Speed`; be aware that when the fan speed slider is at the lowest value, it turns the device off. By default, the plugin uses _LOW_ and _HIGH_ to request these settings and these commands can be configured using `cmdLow` and `cmdHigh`; if your device uses _Low_ and _High_, add these two additional parameters to your config. Additional parameters can be found in the sample below.
+
+```json5
+{
+    "name": "My Heat Convector",
+    "type": "Convector",
+    "manufacturer": "Gorenje",
+    "model": "OptiHeat 2000 EWP",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+
+    /* Additional parameters to override defaults only if needed */
+
+    /* Override phrase for low setting */
+    "cmdLow": "Low",
+
+    /* Override phrase for high setting */
+    "cmdHigh": "High",
+
+    /* This device does not provide locking the physical controls */
+    "noChildLock": true,
+
+    /* This device has no function to change the temperature units */
+    "noTemperatureUnit": true,
+
+    /* Minimum temperature supported, in Celsius (°C) */
+    "minTemperature": 15,
+
+    /* Maximum temperature supported, in Celsius (°C) */
+    "maxTemperature": 35
 }
 ```
 
