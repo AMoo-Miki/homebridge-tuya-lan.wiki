@@ -240,3 +240,5 @@ These are switches allow turning on and off, and dimming.
 My hope is to be able to grow the list of device types that this plugin can support. It would be hard to get my hands on every possible type of device but you can help by sending me the "signature" your device uses and I could add support for it. If you are comfortable coding, you could even raise a pull request.
 
 To get the signature of your device, after getting its `id` and `key`, configure it as a `SimpleLight`. After restarting Homebridge, check the logs and look for `Ready to handle <your device name> with signature <a JSON string>`. Then raise an [issue](https://github.com/AMoo-Miki/homebridge-tuya-lan/issues) and put in (a) the name and type of your device, (b) the signature, and (c) if you find one, a link to its description or where it is sold online.
+
+I would mostly need to know what each identifier in the signature means. Disconnect your phone from WiFi so you can use the Tuya app and this plugin to communicate with your device simultaneously. Change the parameters of your device in the Tuya app and watch the logs to see what changes; add these findings to the issue you raise.
