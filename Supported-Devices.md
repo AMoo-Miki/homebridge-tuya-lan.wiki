@@ -4,18 +4,57 @@ The `type` of devices available are:
 
 |Device  |Type|Notes  |
 |:---|:---:|:---|
-|Smart Plug|`Outlet`|Smart plugs that just turn on and off| 
+|Smart Plug|`Outlet`<sup>[1](#outlet)</sup>|Smart plugs that just turn on and off| 
 |Smart Light Bulb Socket|`SimpleLight`|Light sockets that just turn on and off|
 |Simple Light Bulb|`SimpleLight`|Light bulbs that just turn on and off|
-|Tunable White Light Bulb|`TWLight`<sup>[1](#tunable-white-light-bulb)</sup>|Bulbs with tunable white and dimming functionality|
-|White and Color Light Bulb|`RGBTWLight`<sup>[2](#white-and-color-light-bulb)</sup>|Colored bulbs with tunable white and dimming functionality|
-|Smart Power Strip|`MultiOutlet`<sup>[3](#smart-power-strips)</sup>|Smart power strips that allow each outlet to be turned on and off individually <small>([instructions](#smart-power-strips))</small>|
+|Tunable White Light Bulb|`TWLight`<sup>[2](#tunable-white-light-bulb)</sup>|Bulbs with tunable white and dimming functionality|
+|White and Color Light Bulb|`RGBTWLight`<sup>[3](#white-and-color-light-bulb)</sup>|Colored bulbs with tunable white and dimming functionality|
+|Smart Power Strip|`MultiOutlet`<sup>[4](#smart-power-strips)</sup>|Smart power strips that allow each outlet to be turned on and off individually <small>([instructions](#smart-power-strips))</small>|
 |Slightly Smart Power Strip|`Outlet`|Smart power strips that don't allow individual control of the outlets|
-|Air Conditioner|`AirConditioner`<sup>[4](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
-|Heat Convector|`Convector`<sup>[5](#heat-convectors)</sup>|Heating panels <small>([instructions](#air-conditioners))</small>|
+|Air Conditioner|`AirConditioner`<sup>[5](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
+|Heat Convector|`Convector`<sup>[6](#heat-convectors)</sup>|Heating panels <small>([instructions](#air-conditioners))</small>|
 
 
 ## Additional Parameters
+### Outlet
+These are plugs with a single outlet that can only be turned on or off.
+
+```json5
+{
+    "name": "My Outlet",
+    "type": "Outlet",
+    "manufacturer": "EZH",
+    "model": "Wifi Mini Smart Life Outlet",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+
+    /* If your device provides energy parameters, define these */
+
+    /* Datapoint identifier for voltage reporting */
+    "voltsId": 9,
+
+    /* Datapoint identifier for amperage reporting */
+    "ampsId": 8,
+
+    /* Datapoint identifier for wattage reporting */
+    "wattsId": 7,
+
+    /* Often voltage is reported divided by 10; if that is not the case for you, override the default */
+    "voltsDivisor": 10,
+
+    /* Often amperage is reported divided by 1000; if that is not the case for you, override the default */
+    "ampsDivisor": 1000,
+
+    /* Often wattage is reported divided by 10; if that is not the case for you, override the default */
+    "wattsDivisor": 10,
+
+    /* Additional parameters to override defaults only if needed */
+
+    /* Override the default datapoint identifier for power */
+    "dpPower": 1
+}
+```
+
 ### Tunable White Light Bulb
 These are light bulbs that let you control the brightness and tune the bulb's light from warm white to daylight white.
 
