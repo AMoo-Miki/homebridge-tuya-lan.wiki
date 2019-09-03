@@ -207,7 +207,7 @@ The heating panels have a _low_ or _high_ setting but since HomeKit's definition
     /* Override the default datapoint identifier for rotation speed */
     "dpRotationSpeed": 4,
 
-    /* Override the default datapoint identifier for child-lock*/
+    /* Override the default datapoint identifier for child-lock */
     "dpChildLock": 6,
 
     /* Override the default datapoint identifier for temperature-display units */
