@@ -14,6 +14,7 @@ The `type` of devices available are:
 |Air Conditioner|`AirConditioner`<sup>[5](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
 |Heat Convector|`Convector`<sup>[6](#heat-convectors)</sup>|Heating panels <small>([instructions](#heat-convectors))</small>|
 |Simple Dimmers|`SimpleDimmer`<sup>[7](#simple-dimmers)</sup>|Dimmer switches with power control <small>([instructions](#simple-dimmers))</small>|
+|Simple Heaters|`SimpleHeater`<sup>[7](#simple-heaters)</sup>|Heating solutions with only temperature control <small>([instructions](#simple-heater))</small>|
 
 
 ## Additional Parameters
@@ -233,6 +234,37 @@ These are switches allow turning on and off, and dimming.
 
     /* Override the default datapoint identifier for brightness */
     "dpBrightness": 2
+}
+```
+
+### Simple Heaters
+While defined mainly to develop a more robust device type, this can be used to control a heating device by only setting a desired temperature.
+
+```json5
+{
+    "name": "My Simple heater",
+    "type": "SimpleHeater",
+    "manufacturer": "Branded",
+    "model": "Simple",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+
+    /* Additional parameters to override defaults only if needed */
+
+    /* Override the default datapoint identifier for being active */
+    "dpActive": 1,
+
+    /* Override the default datapoint identifier for the desired temperature */
+    "dpDesiredTemperature": 2,
+
+    /* Override the default datapoint identifier for the current temperature */
+    "dpCurrentTemperature": 3,
+
+    /* Minimum temperature supported, in Celsius (°C) */
+    "minTemperature": 15,
+
+    /* Maximum temperature supported, in Celsius (°C) */
+    "maxTemperature": 35
 }
 ```
 
