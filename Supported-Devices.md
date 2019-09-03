@@ -14,7 +14,7 @@ The `type` of devices available are:
 |Air Conditioner|`AirConditioner`<sup>[5](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
 |Heat Convector|`Convector`<sup>[6](#heat-convectors)</sup>|Heating panels <small>([instructions](#heat-convectors))</small>|
 |Simple Dimmers|`SimpleDimmer`<sup>[7](#simple-dimmers)</sup>|Dimmer switches with power control <small>([instructions](#simple-dimmers))</small>|
-|Simple Heaters|`SimpleHeater`<sup>[7](#simple-heaters)</sup>|Heating solutions with only temperature control <small>([instructions](#simple-heater))</small>|
+|Simple Heaters|`SimpleHeater`<sup>[8](#simple-heaters)</sup>|Heating solutions with only temperature control <small>([instructions](#simple-heater))</small>|
 
 
 ## Additional Parameters
