@@ -7,6 +7,7 @@ The `type` of devices available are:
 |Smart Plug|`Outlet`|Smart plugs that just turn on and off| 
 |Smart Light Bulb Socket|`SimpleLight`|Light sockets that just turn on and off|
 |Simple Light Bulb|`SimpleLight`|Light bulbs that just turn on and off|
+|Tunable White Light Bulb|`TWLight`|Bulbs with tunable white and dimming functionality|
 |White and Color Light Bulb|`RGBTWLight`|Colored bulbs with tunable white and dimming functionality|
 |Smart Power Strip|`MultiOutlet`<sup>[1](#smart-power-strips)</sup>|Smart power strips that allow each outlet to be turned on and off individually <small>([instructions](#smart-power-strips))</small>|
 |Slightly Smart Power Strip|`Outlet`|Smart power strips that don't allow individual control of the outlets|
@@ -15,6 +16,74 @@ The `type` of devices available are:
 
 
 ## Additional Parameters
+### Tunable White Light Bulb
+These are light bulbs that let you control the brightness and tune the bulb's light from warm white to daylight white.
+
+```json5
+{
+    "name": "My Tunable White Bulb",
+    "type": "TWLight",
+    "manufacturer": "Iotton",
+    "model": "Smart White Bulb",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+
+    /* Additional parameters to override defaults only if needed */
+
+    /* Override the default datapoint identifier for power */
+    "dpPower": 1,
+
+    /* Override the default datapoint identifier for brightness */
+    "dpBrightness": 2,
+
+    /* Override the default datapoint identifier for color-temperature */
+    "dpColorTemperature": 3,
+
+    /* Minimum white temperature mired value (See https://en.wikipedia.org/wiki/Mired) */
+    "minWhiteColor": 140,
+
+    /* Maximum white temperature mired value */
+    "maxWhiteColor": 400
+}
+```
+
+### White and Color Light Bulb
+These are bulbs that can produce white light as well as colors and allow you to control the brightness. They also let you tune the color-temperature of the white light. 
+
+```json5
+{
+    "name": "My Colored Bulb",
+    "type": "RGBTWLight",
+    "manufacturer": "Novostella",
+    "model": "Color Changing Floor Light",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+
+    /* Additional parameters to override defaults only if needed */
+
+    /* Override the default datapoint identifier for power */
+    "dpPower": 1,
+
+    /* Override the default datapoint identifier for mode (white vs color) */
+    "dpMode": 2,
+
+    /* Override the default datapoint identifier for brightness */
+    "dpBrightness": 3,
+
+    /* Override the default datapoint identifier for color-temperature of the whites */
+    "dpColorTemperature": 4,
+
+    /* Override the default datapoint identifier for color */
+    "dpColor": 5,
+
+    /* Minimum white temperature mired value (See https://en.wikipedia.org/wiki/Mired) */
+    "minWhiteColor": 140,
+
+    /* Maximum white temperature mired value */
+    "maxWhiteColor": 400
+}
+```
+
 ### Smart Power Strips
 These device can have any number of controllable outlets. To let the plugin know how many your device supports, add an additional parameter named `outletCount`.
 
@@ -67,7 +136,7 @@ These devices have cooling and/or heating capabilities; they could also have _dr
     "maxTemperature": 40,
 
     /* Temperature change steps, in Celsius (°C) */
-    "minTemperatureSteps": 1,
+    "minTemperatureSteps": 1
 }
 ```
 
