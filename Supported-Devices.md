@@ -7,12 +7,12 @@ The `type` of devices available are:
 |Smart Plug|`Outlet`|Smart plugs that just turn on and off| 
 |Smart Light Bulb Socket|`SimpleLight`|Light sockets that just turn on and off|
 |Simple Light Bulb|`SimpleLight`|Light bulbs that just turn on and off|
-|Tunable White Light Bulb|`TWLight`|Bulbs with tunable white and dimming functionality|
-|White and Color Light Bulb|`RGBTWLight`|Colored bulbs with tunable white and dimming functionality|
-|Smart Power Strip|`MultiOutlet`<sup>[1](#smart-power-strips)</sup>|Smart power strips that allow each outlet to be turned on and off individually <small>([instructions](#smart-power-strips))</small>|
+|Tunable White Light Bulb|`TWLight`<sup>[1](#tunable-white-light-bulb)</sup>|Bulbs with tunable white and dimming functionality|
+|White and Color Light Bulb|`RGBTWLight`<sup>[2](#white-and-color-light-bulb)</sup>|Colored bulbs with tunable white and dimming functionality|
+|Smart Power Strip|`MultiOutlet`<sup>[3](#smart-power-strips)</sup>|Smart power strips that allow each outlet to be turned on and off individually <small>([instructions](#smart-power-strips))</small>|
 |Slightly Smart Power Strip|`Outlet`|Smart power strips that don't allow individual control of the outlets|
-|Air Conditioner|`AirConditioner`<sup>[2](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
-|Heat Convector|`Convector`<sup>[3](#heat-convectors)</sup>|Heating panels <small>([instructions](#air-conditioners))</small>|
+|Air Conditioner|`AirConditioner`<sup>[4](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
+|Heat Convector|`Convector`<sup>[5](#heat-convectors)</sup>|Heating panels <small>([instructions](#air-conditioners))</small>|
 
 
 ## Additional Parameters
