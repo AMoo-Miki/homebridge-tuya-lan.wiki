@@ -142,6 +142,35 @@ These device can have any number of controllable outlets. To let the plugin know
 }
 ```
 
+### Non-sequential Power Strips
+Some smart power strips don't have sequential data-points. Using `CustomMultiOutlet` you can introduce the data-points.
+
+```json5
+{
+    "name": "My Power Strip",
+    "type": "CustomMultiOutlet",
+    "manufacturer": "GeekBee",
+    "model": "Smart Wifi Power Strip",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+    /* Introduce your data-points here; add more as needed. */
+    "outlets": [
+        {
+            "name": "Outlet 1",
+            "dp": 1
+        },
+        {
+            "name": "Outlet 2",
+            "dp": 2
+        },
+        {
+            "name": "USB 1",
+            "dp": 7
+        }
+    ]
+}
+```
+
 ### Air Conditioners
 These devices have cooling and/or heating capabilities; they could also have _dry_, _fan_, or others modes but HomeKit's definition doesn't facilitate modes other than _heat_, _cool_, and _auto_. By default, _heat_ and _cool_ modes are enabled; to let the plugin know that a device doesn't have heating or cooling capabilities, add an additional parameter named `noHeat` or `noCool` and set it to `true`. Tuya devices don't follow a unified pattern for naming the modes, for example cooling mode is called _COOL_ on Kogan's KAPRA14WFGA and _cold_ on Igenix's IG9901WIFI; by default, the plugin uses the phrases _COOL_ and _HEAT_ while communicating with your device but to let the plugin know that a device has different phrases, add additional parameters using `cmdHeat` and `cmdCool`. Additional parameters can be found in the sample below.
 
