@@ -123,7 +123,8 @@ These are bulbs that can produce white light as well as colors and allow you to 
     /* Override the default datapoint identifier for color */
     "dpColor": 5,
 
-    /* Minimum white temperature mired value (See https://en.wikipedia.org/wiki/Mired) */
+    /* Minimum white temperature mired value
+       (See https://en.wikipedia.org/wiki/Mired) */
     "minWhiteColor": 140,
 
     /* Maximum white temperature mired value */
@@ -341,7 +342,8 @@ While still in early testing, you can use this to open and close the garage door
     /* Override the default datapoint identifier for the state of the door */
     "dpStatus": 2,
 
-    /* If the app reports open when the door is closed, and reports closed when it is open */
+    /* If the app reports open when the door is closed, 
+       and reports closed when it is open */
     "flipState": true
 }
 ```
