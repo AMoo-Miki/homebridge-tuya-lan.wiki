@@ -9,12 +9,13 @@ The `type` of devices available are:
 |Simple Light Bulb|`SimpleLight`|Light bulbs that just turn on and off|
 |Tunable White Light Bulb|`TWLight`<sup>[2](#tunable-white-light-bulbs)</sup>|Bulbs with tunable white and dimming functionality <small>([instructions](#tunable-white-light-bulbs))</small>|
 |White and Color Light Bulb|`RGBTWLight`<sup>[3](#white-and-color-light-bulbs)</sup>|Colored bulbs with tunable white and dimming functionality <small>([instructions](#white-and-color-light-bulbs))</small>|
-|Smart Power Strip|`MultiOutlet`<sup>[4](#smart-power-strips)</sup>|Smart power strips that allow each outlet to be turned on and off individually <small>([instructions](#smart-power-strips))</small>|
-|Slightly Smart Power Strip|`Outlet`|Smart power strips that don't allow individual control of the outlets|
-|Air Conditioner|`AirConditioner`<sup>[5](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
-|Heat Convector|`Convector`<sup>[6](#heat-convectors)</sup>|Heating panels <small>([instructions](#heat-convectors))</small>|
-|Simple Dimmers|`SimpleDimmer`<sup>[7](#simple-dimmers)</sup>|Dimmer switches with power control <small>([instructions](#simple-dimmers))</small>|
-|Simple Heaters|`SimpleHeater`<sup>[8](#simple-heaters)</sup>|Heating solutions with only temperature control <small>([instructions](#simple-heater))</small>|
+|Smart Power Strip|`MultiOutlet`<sup>[4](#smart-power-strips)</sup>|Smart power strips that have sequential data-points and allow each outlet to be turned on and off individually <small>([instructions](#smart-power-strips))</small>|
+|Non-sequential Power Strip|`CustomMultiOutlet`<sup>[5](#smart-power-strips)</sup>|Smart power strips that have non-sequential data-points for each outlet <small>([instructions](#smart-power-strips))</small>|
+|Barely Smart Power Strip|`Outlet`|Smart power strips that don't allow individual control of the outlets|
+|Air Conditioner|`AirConditioner`<sup>[6](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
+|Heat Convector|`Convector`<sup>[7](#heat-convectors)</sup>|Heating panels <small>([instructions](#heat-convectors))</small>|
+|Simple Dimmers|`SimpleDimmer`<sup>[8](#simple-dimmers)</sup>|Dimmer switches with power control <small>([instructions](#simple-dimmers))</small>|
+|Simple Heaters|`SimpleHeater`<sup>[9](#simple-heaters)</sup>|Heating solutions with only temperature control <small>([instructions](#simple-heater))</small>|
 
 
 ## Additional Parameters
