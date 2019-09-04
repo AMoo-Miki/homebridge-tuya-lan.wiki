@@ -85,7 +85,8 @@ These are light bulbs that let you control the brightness and tune the bulb's li
     /* Override the default datapoint identifier for color-temperature */
     "dpColorTemperature": 3,
 
-    /* Minimum white temperature mired value (See https://en.wikipedia.org/wiki/Mired) */
+    /* Minimum white temperature mired value
+       (See https://en.wikipedia.org/wiki/Mired) */
     "minWhiteColor": 140,
 
     /* Maximum white temperature mired value */
