@@ -14,8 +14,9 @@ The `type` of devices available are:
 |Barely Smart Power Strip|`Outlet`|Smart power strips that don't allow individual control of the outlets|
 |Air Conditioner|`AirConditioner`<sup>[6](#air-conditioners)</sup>|Cooling and heating devices <small>([instructions](#air-conditioners))</small>|
 |Heat Convector|`Convector`<sup>[7](#heat-convectors)</sup>|Heating panels <small>([instructions](#heat-convectors))</small>|
-|Simple Dimmers|`SimpleDimmer`<sup>[8](#simple-dimmers)</sup>|Dimmer switches with power control <small>([instructions](#simple-dimmers))</small>|
-|Simple Heaters|`SimpleHeater`<sup>[9](#simple-heaters)</sup>|Heating solutions with only temperature control <small>([instructions](#simple-heater))</small>|
+|Simple Dimmer|`SimpleDimmer`<sup>[8](#simple-dimmers)</sup>|Dimmer switches with power control <small>([instructions](#simple-dimmers))</small>|
+|Simple Heater|`SimpleHeater`<sup>[9](#simple-heaters)</sup>|Heating solutions with only temperature control <small>([instructions](#simple-heaters))</small>|
+|Garage Door|`GarageDoor`<sup>[10](#garage-doors)</sup>|Smart garage doors or garage door openers <small>([instructions](#garage-doors))</small>|
 
 
 ## Additional Parameters
@@ -290,7 +291,7 @@ While defined mainly to develop a more robust device type, this can be used to c
 
 ```json5
 {
-    "name": "My Simple heater",
+    "name": "My Simple Heater",
     "type": "SimpleHeater",
     "manufacturer": "Branded",
     "model": "Simple",
@@ -313,6 +314,31 @@ While defined mainly to develop a more robust device type, this can be used to c
 
     /* Maximum temperature supported, in Celsius (°C) */
     "maxTemperature": 35
+}
+```
+
+### Garage Doors
+While still in early testing, you can use this to open and close the garage doors. If your garage door or garage door opener does more that just open and close, for example reports its position or detects obstacles, please create an issue and paste your signature with any information you can provide; this is so we can build a better solution for you together.
+
+```json5
+{
+    "name": "My Garage Door",
+    "type": "GarageDoor",
+    "manufacturer": "eWeLink",
+    "model": "WiFi Switch Garage Door Controller",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+
+    /* Additional parameters to override defaults only if needed */
+
+    /* Override the default datapoint identifier for triggering the opener */
+    "dpAction": 1,
+
+    /* Override the default datapoint identifier for the state of the door */
+    "dpStatus": 2,
+
+    /* If the app reports open when the door is closed, and reports closed when it is open */
+    "flipState": true
 }
 ```
 
