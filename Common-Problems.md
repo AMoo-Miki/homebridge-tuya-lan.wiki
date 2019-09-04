@@ -14,4 +14,4 @@
 * If the Tuya, Smart Life, or similar app is running on your phone, it prevents the devices from talking to the plugin. Make sure the app is killed on your phone and not just minimized or hidden.
 
 ### Odd message from _name_ with command 8
-This is an indicator of an unknown API. Create an issue if none is there and I will try to figure it out.
+This is an indicator of an unknown API. Create an issue if none is there and I will try to figure it out or find someone who has.
