@@ -43,13 +43,16 @@ These are plugs with a single outlet that can only be turned on or off.
     /* Datapoint identifier for wattage reporting */
     "wattsId": 7,
 
-    /* Often voltage is reported divided by 10; if that is not the case for you, override the default */
+    /* Often voltage is reported divided by 10; if that is 
+       not the case for you, override the default */
     "voltsDivisor": 10,
 
-    /* Often amperage is reported divided by 1000; if that is not the case for you, override the default */
+    /* Often amperage is reported divided by 1000; if that is
+       not the case for you, override the default */
     "ampsDivisor": 1000,
 
-    /* Often wattage is reported divided by 10; if that is not the case for you, override the default */
+    /* Often wattage is reported divided by 10; if that is
+       not the case for you, override the default */
     "wattsDivisor": 10,
 
     /* Additional parameters to override defaults only if needed */
