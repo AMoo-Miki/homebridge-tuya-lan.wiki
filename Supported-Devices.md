@@ -366,7 +366,7 @@ Normally the blinds don't report their position. This plugin attempts to time th
     /* How many seconds does it take to fully open from a fully closed state  */
     "timeToOpen": 45,
 
-    /* How many seconds it spent tightening the blinds while closing */
+    /* How many seconds it spends tightening the blinds while closing */
     "timeToTighten": 0,
 
     /* If the app reports open when the blinds are closed, 
