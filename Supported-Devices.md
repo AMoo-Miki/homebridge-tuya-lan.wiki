@@ -17,6 +17,7 @@ The `type` of devices available are:
 |Simple Dimmer|`SimpleDimmer`<sup>[8](#simple-dimmers)</sup>|Dimmer switches with power control <small>([instructions](#simple-dimmers))</small>|
 |Simple Heater|`SimpleHeater`<sup>[9](#simple-heaters)</sup>|Heating solutions with only temperature control <small>([instructions](#simple-heaters))</small>|
 |Garage Door|`GarageDoor`<sup>[10](#garage-doors)</sup>|Smart garage doors or garage door openers <small>([instructions](#garage-doors))</small>|
+|Simple Blinds|`SimpleBlinds`<sup>[11](#simple-blinds)</sup>|Smart blinds and smart switches that control blinds <small>([instructions](#simple-blinds))</small>|
 
 
 ## Additional Parameters
@@ -344,6 +345,32 @@ While still in early testing, you can use this to open and close the garage door
 
     /* If the app reports open when the door is closed, 
        and reports closed when it is open */
+    "flipState": true
+}
+```
+
+### Simple Blinds
+Normally the blinds don't report their position. This plugin attempts to time the movements to guesstimate the positions. You can adjust a few parameters to make it really close for you.
+
+```json5
+{
+    "name": "My Simple Blinds",
+    "type": "SimpleBlinds",
+    "manufacturer": "TeePao",
+    "model": "Roller Switch",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+
+    /* Additional parameters to override defaults only if needed */
+
+    /* How many seconds does it take to fully open from a fully closed state  */
+    "timeToOpen": 45,
+
+    /* How many seconds it spent tightening the blinds while closing */
+    "timeToTighten": 0,
+
+    /* If the app reports open when the blinds are closed, 
+       and reports closed when they are open */
     "flipState": true
 }
 ```
