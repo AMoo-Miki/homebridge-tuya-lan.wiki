@@ -379,7 +379,7 @@ Normally the blinds don't report their position. This plugin attempts to time th
 }
 ```
 
-## Adding Supported for New Devices
+## Adding Support for New Devices
 My hope is to be able to grow the list of device-types that this plugin can support. It would be hard to get my hands on every possible type of device but you can help by sending me the "schema" **and** "signature" your device uses and I could add support for it. If you are comfortable coding, you could even raise a pull request.
 
 To get the schema of your device, follow [the same steps you took](https://github.com/AMoo-Miki/homebridge-tuya-lan/wiki/Setup-Instructions) to obtain the `id` and `key` (all procedures within step _5_), but run `tuya-lan-find --schema` (in step _i_) so the output contains the "schema" and "extras".
