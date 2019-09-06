@@ -315,6 +315,10 @@ While defined mainly to develop a more robust device type, this can be used to c
     /* Override the default datapoint identifier for the current temperature */
     "dpCurrentTemperature": 3,
 
+    /* If your device reports temperatures in multiples of the real value, introduce it here.
+       e.g., if your device reports 155 for 15.5°C, use the value 10 */
+    "temperatureDivisor": 1,
+
     /* Minimum temperature supported, in Celsius (°C) */
     "minTemperature": 15,
 
