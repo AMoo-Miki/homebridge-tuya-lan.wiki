@@ -18,6 +18,7 @@ The `type` of devices available are:
 |Simple Heater|`SimpleHeater`<sup>[9](#simple-heaters)</sup>|Heating solutions with only temperature control <small>([instructions](#simple-heaters))</small>|
 |Garage Door|`GarageDoor`<sup>[10](#garage-doors)</sup>|Smart garage doors or garage door openers <small>([instructions](#garage-doors))</small>|
 |Simple Blinds|`SimpleBlinds`<sup>[11](#simple-blinds)</sup>|Smart blinds and smart switches that control blinds <small>([instructions](#simple-blinds))</small>|
+|Smart Plug w/ White and Color Lights|`RGBTWOutlet`<sup>[12](#outlets-with-white-and-color-lights)</sup>|Smart plugs that have controllable RGBTW LEDs <small>([instructions](#outlets-with-white-and-color-lights))</small>|
 
 
 ## Additional Parameters
@@ -378,6 +379,72 @@ Normally the blinds don't report their position. This plugin attempts to time th
     "flipState": true
 }
 ```
+
+### Outlets with White and Color Lights
+These are plugs with a single outlet that that have controllable white and colored LEDs on them.
+
+```json5
+{
+    "name": "My Colored Outlet",
+    "type": "RGBTWOutlet",
+    "manufacturer": "EZH",
+    "model": "Wifi Colored Smart Life Outlet",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+
+    /* If your device provides energy parameters, define these */
+
+    /* Datapoint identifier for voltage reporting */
+    "voltsId": 9,
+
+    /* Datapoint identifier for amperage reporting */
+    "ampsId": 8,
+
+    /* Datapoint identifier for wattage reporting */
+    "wattsId": 7,
+
+    /* Often voltage is reported divided by 10; if that is 
+       not the case for you, override the default */
+    "voltsDivisor": 10,
+
+    /* Often amperage is reported divided by 1000; if that is
+       not the case for you, override the default */
+    "ampsDivisor": 1000,
+
+    /* Often wattage is reported divided by 10; if that is
+       not the case for you, override the default */
+    "wattsDivisor": 10,
+
+    /* Additional parameters to override defaults only if needed */
+
+    /* Override the default datapoint identifier for outlet power */
+    "dpPower": 101,
+
+    /* Override the default datapoint identifier for light power */
+    "dpLight": 1,
+
+    /* Override the default datapoint identifier for mode (white vs color) */
+    "dpMode": 2,
+
+    /* Override the default datapoint identifier for brightness */
+    "dpBrightness": 3,
+
+    /* Override the default datapoint identifier for color-temperature of the whites */
+    "dpColorTemperature": 4,
+
+    /* Override the default datapoint identifier for color */
+    "dpColor": 5,
+
+    /* Minimum white temperature mired value
+       (See https://en.wikipedia.org/wiki/Mired) */
+    "minWhiteColor": 140,
+
+    /* Maximum white temperature mired value */
+    "maxWhiteColor": 400
+,
+}
+```
+
 
 ## Adding Support for New Devices
 My hope is to be able to grow the list of device-types that this plugin can support. It would be hard to get my hands on every possible type of device but you can help by sending me the "schema" **and** "signature" your device uses and I could add support for it. If you are comfortable coding, you could even raise a pull request.
