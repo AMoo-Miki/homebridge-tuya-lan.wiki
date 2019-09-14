@@ -5,6 +5,7 @@ You will need your iPhone and console access to the server you are using or plan
 1) If you haven't already, install and configure [Homebridge](https://github.com/nfarina/homebridge).
 1) Install this plugin using `npm i -g homebridge-tuya-lan`.
 1) Add all your devices to the **_Tuya Smart_** app to avoid having to repeat these steps.
+    * Using any app other than Tuya Smart might not result in the desired outcome. You _might_ be able to install the Tuya Smart app, extract `id` and `key` combinations, and simply abandon or uninstall it, without the `key` going bad. 
 1) Make sure the _Tuya Smart_ app is not running or minimized.
 1) Follow these steps to get the `id` and `key` combinations for the devices. These instructions were created for iOS 13; using older versions of iOS, you might see some slight differences.
     1) Execute `tuya-lan-find`. Within a few seconds, you would be shown (a) a QR code and (b) details of the proxy server.
